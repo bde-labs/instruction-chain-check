@@ -1,0 +1,18 @@
+{
+  "files": [
+    {"path": ".github/copilot-instructions.md", "bytes": 600},
+    {"path": ".github/instructions/web.instructions.md", "bytes": 400, "frontmatter": {"applyTo": "**/*.ts,**/*.tsx", "excludeAgent": "code-review"}},
+    {"path": ".github/instructions/py.instructions.md", "bytes": 300, "frontmatter": {"applyTo": "src/*.py"}},
+    {"path": ".github/instructions/none.instructions.md", "bytes": 300, "frontmatter": {"applyTo": "docs/**/*.rst"}},
+    {"path": ".github/instructions/open.instructions.md", "bytes": 300},
+    {"path": "notes/foo.instructions.md", "bytes": 200},
+    {"path": "AGENTS.md", "bytes": 500},
+    {"path": "pkg/AGENTS.md", "bytes": 500},
+    {"path": "CLAUDE.md", "bytes": 250},
+    {"path": "src/a.py", "bytes": 100},
+    {"path": "src/a/b.py", "bytes": 100},
+    {"path": "a/b.ts", "bytes": 100},
+    {"path": "pkg/x.py", "bytes": 100}
+  ],
+  "pr_changed": [".github/copilot-instructions.md", "src/a.py"]
+}
