@@ -1,0 +1,10 @@
+{
+  "files": [
+    {"path": "AGENTS.md", "bytes": 1200},
+    {"path": "src/a.py", "bytes": 300}
+  ],
+  "codex_home_files": [
+    {"path": "AGENTS.md", "bytes": 700}
+  ],
+  "trusted": false
+}

@@ -1,0 +1,7 @@
+{
+  "files": [
+    {"path": "AGENTS.md", "bytes": 20000},
+    {"path": "pkg/AGENTS.md", "bytes": 20000},
+    {"path": "pkg/x.py", "bytes": 100}
+  ]
+}
