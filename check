@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+expect() {
+  want=$1
+  shift
+  python3 -B -m instruction_chain_check "$@" >/dev/null 2>&1
+  code=$?
+  [ "$code" -eq "$want" ] || { echo "expected exit $want for: $*, got $code"; fail=1; }
+}
+expect 0 samples/tree-codex.json --target services/payments/x.py
+expect 0 samples/tree-codex.json --target tools/run.py
+expect 0 samples/tree-big.json --target pkg/x.py
+expect 0 --max-bytes 65536 samples/tree-big.json --target pkg/x.py
+expect 0 samples/tree-untrusted.json --target src/a.py
+expect 0 --json samples/tree-copilot.json --target src/a.py
+expect 2 samples/broken.json --target a.py
+expect 2 samples/missing.json --target a.py
+expect 2 samples/tree-big.json
+expect 2 --bogus
+expect 2
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fail=1; fi
+exit $fail
