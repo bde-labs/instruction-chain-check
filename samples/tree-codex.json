@@ -1,0 +1,17 @@
+{
+  "files": [
+    {"path": "AGENTS.md", "bytes": 1200},
+    {"path": "services/payments/AGENTS.override.md", "bytes": 800},
+    {"path": "services/payments/AGENTS.md", "bytes": 900},
+    {"path": "services/payments/x.py", "bytes": 300},
+    {"path": "tools/TEAM_GUIDE.md", "bytes": 500},
+    {"path": "tools/GUIDE.md", "bytes": 400},
+    {"path": "tools/agents.md", "bytes": 100},
+    {"path": "tools/run.py", "bytes": 200}
+  ],
+  "codex_home_files": [
+    {"path": "AGENTS.override.md", "bytes": 300},
+    {"path": "AGENTS.md", "bytes": 700}
+  ],
+  "codex": {"project_doc_fallback_filenames": ["TEAM_GUIDE.md"]}
+}
